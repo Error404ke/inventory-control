@@ -1,2 +1,2 @@
 # inventory-control
-inventory
+inventory manager for every business 
